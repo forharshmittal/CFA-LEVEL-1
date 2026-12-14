@@ -12,7 +12,7 @@ The repository is divided into 10 groups, mapping directly to the CFA Level 1 to
 2. **Economics:** Macro/microeconomic principles and currency exchange.
 3. **Financial Statement Analysis (FSA):** Assessing earnings quality, cash flow operating activities, and ratio analysis.
 4. **Corporate Issuers:** Cost of capital, leverage, and corporate governance.
-5. **Equity Investments:** Equity valuation models and market efficiency.
+5. **Equities:** Equity valuation models and market efficiency.
 6. **Fixed Income:** Bond valuation, yield measures, and risk metrics.
 7. **Derivatives:** Forward commitments, options, and hedging strategies.
 8. **Alternative Investments:** Real estate, private equity, and commodities.
